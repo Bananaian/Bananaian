@@ -54,6 +54,13 @@
 <p dir="rtl">دفترچه تلفن تلگرامی با دسته‌بندی، جست‌وجو و آمار مخاطبان.</p>
 </td>
 </tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/Bananaian/fvg-htf-bias-strategy"><img src="assets/fvg-htf-bias-strategy.svg" width="100%" alt="FVG HTF Bias Strategy — TradingView research" /></a>
+<p dir="rtl">پژوهش و بک‌تست استراتژی چندتایم‌فریمی Fair Value Gap روی طلا در TradingView.</p>
+</td>
+<td></td>
+</tr>
 </table>
 
 <p><sub>Source repositories are private. Project links are available to authorized collaborators.</sub></p>
