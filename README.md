@@ -59,7 +59,10 @@
 <a href="https://github.com/Bananaian/fvg-htf-bias-strategy"><img src="assets/fvg-htf-bias-strategy.svg" width="100%" alt="FVG HTF Bias Strategy — TradingView research" /></a>
 <p dir="rtl">پژوهش و بک‌تست استراتژی چندتایم‌فریمی Fair Value Gap روی طلا در TradingView.</p>
 </td>
-<td></td>
+<td valign="top">
+<a href="https://github.com/Bananaian/mooz-hq"><img src="assets/mooz-hq.svg" width="100%" alt="MOOZ HQ v3.0.0 — Multi-agent control center" /></a>
+<p dir="rtl">مدیریت عامل‌های هوش مصنوعی، پیگیری وظایف و بررسی خروجی‌ها در یک داشبورد فارسی.</p>
+</td>
 </tr>
 </table>
 
